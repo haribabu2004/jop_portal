@@ -1,0 +1,10 @@
+Backend
+
+start with "index.js" load the necessary files
+express - "FrameWork to to build apis"
+cookiepraser for store the "jwt and session management"
+cors - cross origin requests to connect front and Backend which run on different porst
+
+cloudinary - used to store profile resume of user in cloud instead of storing in 
+             local storage, format image or pdf into "Base64 URI" store in cloud.
+
